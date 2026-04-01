@@ -57,7 +57,7 @@ export function connect<T extends PropTypes>(
       return normalize.input({
         ...parts.input.attrs,
         id: dom.getInputId(scope),
-        autoCapitalize: "off",
+        autoCapitalize: "none",
         name: prop("name"),
         required: prop("required"),
         autoComplete: prop("autoComplete"),
